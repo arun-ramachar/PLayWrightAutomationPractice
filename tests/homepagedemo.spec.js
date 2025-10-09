@@ -20,7 +20,8 @@ test('Home page',async({page})=>{
 
        await expect(page).toHaveTitle('STORE');
        await expect(page).toHaveURL("https://demoblaze.com/index.html");
-       await page.close();
+       await page.quit();
+       
 })
 
 
